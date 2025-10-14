@@ -1,8 +1,8 @@
 package HomeTheater;
 
 public class HomeTheater {
-    private SistemaDeSom som;
-    private SistemaDeVideo video;
+    protected SistemaDeSom som;
+    protected SistemaDeVideo video;
     public HomeTheater(SistemaDeSom som, SistemaDeVideo video) {
         this.som = som;
         this.video = video;
