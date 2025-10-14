@@ -14,7 +14,9 @@ public class EquipamentoEletronico {
     }
 
     public void setTensao(float tensao) {
-        this.tensao = tensao;
+        if (tensao > 0) {
+            this.tensao = tensao;
+        }
     }
 
     public float getConsumo() {
